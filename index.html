@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WorkNest — Find Your Space. Build Your Future. Modern coworking space offering Hot Desks, Dedicated Desks, and Private Cabins with 24/7 access and high-speed Wi-Fi.">
+  <title>WorkNest | Find Your Space. Build Your Future.</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%230F1E36'/%3E%3Cpath d='M8.5 12L13.5 24L18 14.5L22.5 24L27.5 12' stroke='%23FFFFFF' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='18' cy='9' r='2.2' fill='%23D4AF37'/%3E%3C/svg%3E">
+
+  <!-- Typography: Plus Jakarta Sans & Inter with clean system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Primary Site Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="WorkNest Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="9" fill="#0F1E36"/>
+            <path d="M8.5 12L13.5 24L18 14.5L22.5 24L27.5 12" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="18" cy="9" r="2" fill="#D4AF37"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">WorkNest</span>
+          <span class="brand-tagline">Find Your Space. Build Your Future.</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         SECTION 1: HOME / HERO
+    ========================================================== -->
+    <section id="home" class="hero" aria-labelledby="hero-heading">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/images/hero-office.jpg"
+          alt="Sunlit modern WorkNest coworking office featuring ergonomic seating, natural oak desks, and glass meeting rooms"
+          class="hero-bg-image"
+        >
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Find Your Space. Build Your Future.
+          </p>
+          <h1 id="hero-heading" class="hero-title">Work Better. Grow Together.</h1>
+          <p class="hero-description">
+            Thoughtfully designed flexible workspaces, quiet focus zones, and collaborative meeting suites built for startups, freelancers, and growing teams.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">Explore Workspace</a>
+            <a href="#contact" class="btn btn-secondary">Contact Us</a>
+          </div>
+
+          <ul class="trust-indicators" aria-label="Key workspace highlights">
+            <li class="trust-item">
+              <svg class="trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>Flexible Plans</span>
+            </li>
+            <li class="trust-item">
+              <svg class="trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                <line x1="12" y1="20" x2="12.01" y2="20"></line>
+              </svg>
+              <span>High-Speed Wi-Fi</span>
+            </li>
+            <li class="trust-item">
+              <svg class="trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>24/7 Access</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: SERVICES & DESK PLANS
+    ========================================================== -->
+    <section id="services" class="section services-section" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Services &amp; Memberships</p>
+          <h2 id="services-heading" class="section-title">Everything You Need to Work at Your Best</h2>
+          <p class="section-subtitle">
+            From enterprise-grade connectivity to artisan coffee and flexible desk plans, WorkNest removes daily friction so you can focus on meaningful work.
+          </p>
+        </div>
+
+        <!-- Workspace Environment Showcase -->
+        <div class="workspace-gallery" aria-label="WorkNest interior spaces">
+          <figure class="gallery-card">
+            <img
+              src="assets/images/workspace-lounge.jpg"
+              alt="WorkNest collaborative coffee lounge with minimalist wooden accents and comfortable seating"
+              loading="lazy"
+            >
+            <figcaption class="gallery-caption">
+              <span class="gallery-title">Collaborative Lounge &amp; Café Bar</span>
+              <span class="gallery-meta">Open seating, espresso bar &amp; informal breakout zones</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img
+              src="assets/images/private-cabin.jpg"
+              alt="Glass-walled private office cabin and dedicated desk suite inside WorkNest"
+              loading="lazy"
+            >
+            <figcaption class="gallery-caption">
+              <span class="gallery-title">Dedicated Desks &amp; Private Cabins</span>
+              <span class="gallery-meta">Acoustic glass suites and ergonomic workstations</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Facilities Grid -->
+        <div class="subsection">
+          <h3 class="subsection-title">Workspace Facilities</h3>
+          <div class="facilities-grid">
+            <article class="facility-card">
+              <div class="facility-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                  <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                  <line x1="12" y1="20" x2="12.01" y2="20"></line>
+                </svg>
+              </div>
+              <h4 class="facility-title">High-Speed Wi-Fi</h4>
+              <p class="facility-desc">Dual-ISP fiber internet with seamless mesh coverage and enterprise security across every floor.</p>
+            </article>
+
+            <article class="facility-card">
+              <div class="facility-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <h4 class="facility-title">Meeting Rooms</h4>
+              <p class="facility-desc">Sound-insulated conference rooms equipped with 4K displays, video conferencing, and whiteboards.</p>
+            </article>
+
+            <article class="facility-card">
+              <div class="facility-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"></path>
+                  <path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H7v-2a2 2 0 0 0-4 0Z"></path>
+                  <path d="M5 18v2"></path>
+                  <path d="M19 18v2"></path>
+                </svg>
+              </div>
+              <h4 class="facility-title">Comfortable Seating</h4>
+              <p class="facility-desc">Lumbar-supporting ergonomic task chairs, wide solid-oak desks, and quiet lounge nooks.</p>
+            </article>
+
+            <article class="facility-card">
+              <div class="facility-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                  <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                  <rect x="6" y="14" width="12" height="8"></rect>
+                </svg>
+              </div>
+              <h4 class="facility-title">Printing Facilities</h4>
+              <p class="facility-desc">Cloud-enabled high-volume color printing, scanning, and essential stationery stations.</p>
+            </article>
+
+            <article class="facility-card">
+              <div class="facility-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+                  <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+                  <line x1="6" y1="2" x2="6" y2="4"></line>
+                  <line x1="10" y1="2" x2="10" y2="4"></line>
+                  <line x1="14" y1="2" x2="14" y2="4"></line>
+                </svg>
+              </div>
+              <h4 class="facility-title">Coffee &amp; Refreshments</h4>
+              <p class="facility-desc">Unlimited freshly brewed specialty coffee, artisanal teas, and chilled hydration stations.</p>
+            </article>
+
+            <article class="facility-card">
+              <div class="facility-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </div>
+              <h4 class="facility-title">24/7 Access</h4>
+              <p class="facility-desc">Smart keycard entry, round-the-clock security, and power backup for uninterrupted productivity.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Desk Membership Plans -->
+        <div class="subsection" id="membership-plans">
+          <div class="subsection-header">
+            <h3 class="subsection-title">Desk Membership Plans</h3>
+            <p class="subsection-desc">Transparent pricing with zero hidden fees. Select a plan to pre-fill your enquiry below.</p>
+          </div>
+
+          <div class="pricing-grid">
+            <!-- Plan 1: Hot Desk -->
+            <article class="pricing-card">
+              <div class="pricing-card-head">
+                <h4 class="plan-name">Hot Desk</h4>
+                <p class="plan-summary">Ideal for freelancers &amp; remote days</p>
+                <div class="plan-price">
+                  <span class="price-amount">₹199</span>
+                  <span class="price-period">/ day</span>
+                </div>
+              </div>
+
+              <ul class="plan-features">
+                <li>Flexible seating</li>
+                <li>High-speed Wi-Fi</li>
+                <li>Common workspace</li>
+                <li>Coffee access</li>
+              </ul>
+
+              <button
+                type="button"
+                class="btn btn-outline btn-block choose-plan-btn"
+                data-plan="Hot Desk"
+              >
+                Choose Plan
+              </button>
+            </article>
+
+            <!-- Plan 2: Dedicated Desk (Recommended) -->
+            <article class="pricing-card is-recommended" aria-label="Dedicated Desk, Recommended Plan">
+              <div class="recommended-badge">Recommended</div>
+              <div class="pricing-card-head">
+                <h4 class="plan-name">Dedicated Desk</h4>
+                <p class="plan-summary">Best for solo founders &amp; daily pros</p>
+                <div class="plan-price">
+                  <span class="price-amount">₹3,999</span>
+                  <span class="price-period">/ month</span>
+                </div>
+              </div>
+
+              <ul class="plan-features">
+                <li>Personal dedicated desk</li>
+                <li>High-speed Wi-Fi</li>
+                <li>Personal locker</li>
+                <li>Meeting room access</li>
+              </ul>
+
+              <button
+                type="button"
+                class="btn btn-primary btn-block choose-plan-btn"
+                data-plan="Dedicated Desk"
+              >
+                Choose Plan
+              </button>
+            </article>
+
+            <!-- Plan 3: Private Cabin -->
+            <article class="pricing-card">
+              <div class="pricing-card-head">
+                <h4 class="plan-name">Private Cabin</h4>
+                <p class="plan-summary">Built for growing teams &amp; privacy</p>
+                <div class="plan-price">
+                  <span class="price-amount">₹9,999</span>
+                  <span class="price-period">/ month</span>
+                </div>
+              </div>
+
+              <ul class="plan-features">
+                <li>Private workspace</li>
+                <li>Premium office facilities</li>
+                <li>Meeting room access</li>
+                <li>Dedicated storage</li>
+              </ul>
+
+              <button
+                type="button"
+                class="btn btn-outline btn-block choose-plan-btn"
+                data-plan="Private Cabin"
+              >
+                Choose Plan
+              </button>
+            </article>
+          </div>
+        </div>
+
+        <!-- Plan Comparison Table -->
+        <div class="subsection comparison-subsection">
+          <div class="subsection-header">
+            <h3 class="subsection-title">Plan Comparison</h3>
+            <p class="subsection-desc">Compare features side-by-side to find the workspace tier that fits your workflow.</p>
+          </div>
+
+          <div class="comparison-card">
+            <table class="comparison-table">
+              <caption class="sr-only">Comparison of Hot Desk, Dedicated Desk, and Private Cabin membership plans</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Feature</th>
+                  <th scope="col">Hot Desk</th>
+                  <th scope="col" class="col-recommended">Dedicated Desk <span class="table-badge">Recommended</span></th>
+                  <th scope="col">Private Cabin</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Pricing</th>
+                  <td data-plan="Hot Desk"><strong>₹199/day</strong></td>
+                  <td data-plan="Dedicated Desk" class="col-recommended"><strong>₹3,999/month</strong></td>
+                  <td data-plan="Private Cabin"><strong>₹9,999/month</strong></td>
+                </tr>
+                <tr>
+                  <th scope="row">Seating Type</th>
+                  <td data-plan="Hot Desk">Flexible open seating</td>
+                  <td data-plan="Dedicated Desk" class="col-recommended">Personal fixed desk</td>
+                  <td data-plan="Private Cabin">Enclosed team suite</td>
+                </tr>
+                <tr>
+                  <th scope="row">Wi-Fi</th>
+                  <td data-plan="Hot Desk">High-speed fiber Wi-Fi</td>
+                  <td data-plan="Dedicated Desk" class="col-recommended">High-speed fiber Wi-Fi</td>
+                  <td data-plan="Private Cabin">Priority fiber + LAN</td>
+                </tr>
+                <tr>
+                  <th scope="row">Locker Availability</th>
+                  <td data-plan="Hot Desk"><span class="status-no">Not included</span></td>
+                  <td data-plan="Dedicated Desk" class="col-recommended"><span class="status-yes">Personal locker</span></td>
+                  <td data-plan="Private Cabin"><span class="status-yes">Dedicated storage</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Meeting Room Access</th>
+                  <td data-plan="Hot Desk"><span class="status-muted">Pay-per-use</span></td>
+                  <td data-plan="Dedicated Desk" class="col-recommended"><span class="status-yes">Included credits</span></td>
+                  <td data-plan="Private Cabin"><span class="status-yes">Priority access</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Private Workspace</th>
+                  <td data-plan="Hot Desk"><span class="status-no">Shared zone</span></td>
+                  <td data-plan="Dedicated Desk" class="col-recommended"><span class="status-no">Open reserved zone</span></td>
+                  <td data-plan="Private Cabin"><span class="status-yes">Lockable private cabin</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: CONTACT & ENQUIRY FORM
+    ========================================================== -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Get in Touch</p>
+          <h2 id="contact-heading" class="section-title">Book a Tour or Send an Enquiry</h2>
+          <p class="section-subtitle">
+            Have questions about memberships, team seating, or visiting our space? Submit an enquiry and our community desk will reach out.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Business Information Panel -->
+          <aside class="contact-info-card" aria-label="WorkNest location and contact details">
+            <h3 class="contact-info-title">Visit WorkNest</h3>
+            <p class="contact-info-lead">
+              Experience our sunlit work floors, acoustic meeting rooms, and café bar in person before choosing your plan.
+            </p>
+
+            <dl class="contact-details-list">
+              <div class="contact-detail-item">
+                <dt>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  Address
+                </dt>
+                <dd>4th Floor, Horizon Atrium, 100 Feet Road, Indiranagar, Bengaluru 560038</dd>
+              </div>
+
+              <div class="contact-detail-item">
+                <dt>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                  Phone (Demo)
+                </dt>
+                <dd>+91 80 4123 7890</dd>
+              </div>
+
+              <div class="contact-detail-item">
+                <dt>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                  Email (Demo)
+                </dt>
+                <dd>hello@worknest-space.example</dd>
+              </div>
+
+              <div class="contact-detail-item">
+                <dt>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  Operating Hours
+                </dt>
+                <dd>24/7 Member Access &bull; Walk-in Tours: Mon–Sat, 9:00 AM – 7:00 PM</dd>
+              </div>
+            </dl>
+
+            <div class="demo-notice">
+              <strong>Demo Environment:</strong> All enquiry submissions are validated locally in your browser. No personal data is stored or transmitted externally.
+            </div>
+          </aside>
+
+          <!-- Enquiry Form -->
+          <div class="enquiry-form-card">
+            <h3 class="form-card-title">Membership Enquiry Form</h3>
+            <p class="form-required-note"><span class="required-star" aria-hidden="true">*</span> All fields are required.</p>
+
+            <!-- Live Success Banner -->
+            <div
+              id="form-success"
+              class="form-success-banner"
+              role="status"
+              aria-live="polite"
+              hidden
+            >
+              <div class="success-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+              <div class="success-body">
+                <h4 class="success-title">Enquiry Submitted Successfully</h4>
+                <p id="success-summary" class="success-text"></p>
+              </div>
+              <button type="button" id="dismiss-success" class="success-dismiss" aria-label="Dismiss confirmation message">&times;</button>
+            </div>
+
+            <form id="enquiry-form" novalidate>
+              <div class="form-grid">
+                <!-- Full Name -->
+                <div class="form-group">
+                  <label for="full-name" class="form-label">
+                    Full Name <span class="required-star" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="full-name"
+                    name="fullName"
+                    class="form-control"
+                    placeholder="e.g., Aarav Sharma"
+                    autocomplete="name"
+                    aria-required="true"
+                    aria-describedby="full-name-error"
+                  >
+                  <p class="field-error" id="full-name-error" aria-live="polite"></p>
+                </div>
+
+                <!-- Email Address -->
+                <div class="form-group">
+                  <label for="email" class="form-label">
+                    Email Address <span class="required-star" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-control"
+                    placeholder="e.g., aarav@company.com"
+                    autocomplete="email"
+                    aria-required="true"
+                    aria-describedby="email-error"
+                  >
+                  <p class="field-error" id="email-error" aria-live="polite"></p>
+                </div>
+
+                <!-- Phone Number -->
+                <div class="form-group">
+                  <label for="phone" class="form-label">
+                    Phone Number (India) <span class="required-star" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    class="form-control"
+                    placeholder="e.g., +91 98765 43210"
+                    autocomplete="tel"
+                    inputmode="tel"
+                    aria-required="true"
+                    aria-describedby="phone-hint phone-error"
+                  >
+                  <p class="field-hint" id="phone-hint">10-digit Indian mobile number (with or without +91)</p>
+                  <p class="field-error" id="phone-error" aria-live="polite"></p>
+                </div>
+
+                <!-- Select Desk Plan -->
+                <div class="form-group">
+                  <label for="desk-plan" class="form-label">
+                    Select Desk Plan <span class="required-star" aria-hidden="true">*</span>
+                  </label>
+                  <select
+                    id="desk-plan"
+                    name="deskPlan"
+                    class="form-control"
+                    aria-required="true"
+                    aria-describedby="desk-plan-error"
+                  >
+                    <option value="">-- Select a Desk Plan --</option>
+                    <option value="Hot Desk">Hot Desk (₹199/day)</option>
+                    <option value="Dedicated Desk">Dedicated Desk (₹3,999/month)</option>
+                    <option value="Private Cabin">Private Cabin (₹9,999/month)</option>
+                  </select>
+                  <p class="field-error" id="desk-plan-error" aria-live="polite"></p>
+                </div>
+
+                <!-- Number of People -->
+                <div class="form-group form-group-full">
+                  <label for="people-count" class="form-label">
+                    Number of People <span class="required-star" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="number"
+                    id="people-count"
+                    name="peopleCount"
+                    class="form-control"
+                    min="1"
+                    max="100"
+                    step="1"
+                    placeholder="e.g., 1"
+                    aria-required="true"
+                    aria-describedby="people-count-error"
+                  >
+                  <p class="field-error" id="people-count-error" aria-live="polite"></p>
+                </div>
+
+                <!-- Message -->
+                <div class="form-group form-group-full">
+                  <label for="message" class="form-label">
+                    Message <span class="required-star" aria-hidden="true">*</span>
+                  </label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    class="form-control form-textarea"
+                    rows="4"
+                    placeholder="Tell us about your preferred start date, team size, or tour timing..."
+                    aria-required="true"
+                    aria-describedby="message-error"
+                  ></textarea>
+                  <p class="field-error" id="message-error" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-submit">
+                  Submit Enquiry
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">WorkNest</span>
+        <p class="footer-tagline">Find Your Space. Build Your Future.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <p class="footer-copy">&copy; 2026 WorkNest Coworking Space. Fictional showcase project.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
